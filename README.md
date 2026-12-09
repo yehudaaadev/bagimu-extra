@@ -164,6 +164,11 @@ Script akan memeriksa dependensi PHP, menyiapkan file SQLite, menjalankan migras
 ## Dokumentasi Pendukung
 
 Informasi teknis lebih terperinci tersedia di folder `docs/`:
+- [Cara Kerja Sistem (Ringkasan End-to-End)](docs/CARA-KERJA-SISTEM.md)
+- [Panduan & Cara Kerja Role Siswa](docs/siswa.md)
+- [Panduan & Cara Kerja Role Wali Kelas](docs/wali-kelas.md)
+- [Panduan & Cara Kerja Role Pembina](docs/pembina.md)
+- [Panduan & Cara Kerja Role Admin & Operator](docs/admin.md)
 - [Panduan Penggunaan Laragon](docs/CARA-JALAN-LARAGON.md)
 - [Panduan Deployment Server & VPS](docs/DEPLOY.md)
 - [Alur Kerja & Panduan Program](docs/alurprogram.md)
